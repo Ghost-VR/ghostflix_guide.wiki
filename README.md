@@ -10,7 +10,8 @@
 - 在最左边 点More 就可以看见所有资源 可以把常用的资源点三个点固定在首页
 
 ## 关于播放器/客户端
-- 有三种播放器/客户端可选：
+- 网页版功能很差，没法看带字幕视频，基本只能听歌用
+- 看视频的话有三种播放器/客户端可选：
 
 ### 1. Plex 官方客户端
 - 官方版客户端
@@ -53,7 +54,7 @@
   - iOS / Mac / Apple TV: Apple Store 直接搜
 
 ## 播放器 / 客户端 配置（重要）
-### Plex 官方客户端
+### 1. Plex 官方客户端
 #### Windows / Mac OS配置
 - 点右上角扳手
 - 点左边 Quality选项
@@ -69,10 +70,9 @@
     - Video quality - Remote streaming 点 Show All 选择 Maximum
     - Music streaming - Remote streaming 选 Original
     - Music streaming - Use low quality on Cellular 关掉
-- 注意！iOS的客户端有一个1分钟的播放时间限制 （每分钟会暂停一次）需要花5美元解锁。(Mac没有）
-- 不想花钱的话 看后面的 Infuse配置
+- 注意！iOS的客户端有一个1分钟的播放时间限制 （每分钟会暂停一次）需要花5美元解锁。(Windows / Mac没有）
 
-### Infuse
+### 2. Infuse
 - 下载客户端之后
   - 最下面点齿轮
   - Add Files - Saved Shares - Add...
@@ -83,7 +83,7 @@
 
 - 之后点最下面的文件夹 就能看到我分享的视频 不用更多配置 直接可看
 
-### Plex Amp (Hi-Fi 音乐用）
+### 3. Plex Amp (Hi-Fi 音乐用）
 - 基本不需要什么额外配置 登陆账号就能直接听
 
 ## 其他要解释的
